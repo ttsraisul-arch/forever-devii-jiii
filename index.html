@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Forever, Devii Jiii ❤️</title>
+  <meta name="description" content="A romantic surprise handcrafted with love for Devii Jiii." />
+  <meta property="og:title" content="A Forever Surprise for Devii Jiii ❤️" />
+  <meta property="og:description" content="Hey, My Beautiful Devii Jiii ❤️ I have something special for you..." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline Rose-Heart SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f48fb1'/%3E%3Cstop offset='100%25' stop-color='%23b83b66'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23fff5f7'/%3E%3Cpath d='M32 52C32 52 10 38.6 10 22.8C10 15.6 15.8 10 22.8 10C27 10 30.6 12.1 32 15.2C33.4 12.1 37 10 41.2 10C48.2 10 54 15.6 54 22.8C54 38.6 32 52 32 52Z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <!-- Luxury Editorial & Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Floating Petals & Hearts Canvas -->
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Floating Ambient Hearts Layer -->
+  <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--bottom" aria-hidden="true"></div>
+
+  <!-- Top Floating Navigation & Music Control (shown cleanly throughout) -->
+  <header class="floating-topbar" id="floatingTopbar">
+    <a href="#landing" class="brand-pill" aria-label="Return to top">
+      <span class="brand-pill__heart" aria-hidden="true">♥</span>
+      <span class="brand-pill__text">Devii Jiii</span>
+    </a>
+
+    <nav class="chapter-nav" id="chapterNav" aria-label="Story chapters">
+      <a href="#envelope-section" class="chapter-nav__link" data-section="envelope-section">Letter</a>
+      <a href="#memories-section" class="chapter-nav__link" data-section="memories-section">Memories</a>
+      <a href="#reasons-section" class="chapter-nav__link" data-section="reasons-section">100 Reasons</a>
+      <a href="#promises-section" class="chapter-nav__link" data-section="promises-section">Promise</a>
+      <a href="#final-section" class="chapter-nav__link" data-section="final-section">Forever</a>
+    </nav>
+
+    <button
+      type="button"
+      id="musicToggleBtn"
+      class="music-pill"
+      aria-label="Play romantic background melody"
+      aria-pressed="false"
+      title="Play or mute original romantic melody"
+    >
+      <span class="music-pill__waves" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="music-pill__label" id="musicToggleLabel">Play Melody</span>
+    </button>
+  </header>
+
+  <main id="mainContent">
+    <!-- =========================================================
+         1. SURPRISE LANDING PAGE
+         ========================================================= -->
+    <section id="landing" class="hero-section" aria-labelledby="heroHeading">
+      <div class="hero-inner">
+        <div class="hero-badge" aria-hidden="true">
+          <span class="hero-badge__line"></span>
+          <span class="hero-badge__text">Handcrafted With All My Heart</span>
+          <span class="hero-badge__line"></span>
+        </div>
+
+        <!-- Radiant Portrait Keepsake Cameo -->
+        <div class="hero-cameo-wrap">
+          <div class="hero-cameo-ring" aria-hidden="true"></div>
+          <div class="hero-cameo-sparkles" aria-hidden="true">
+            <span class="sparkle s1">✦</span>
+            <span class="sparkle s2">♥</span>
+            <span class="sparkle s3">✦</span>
+          </div>
+          <figure class="hero-cameo">
+            <img
+              src="assets/photos/devii1.jpeg"
+              alt="Devii Jiii smiling in golden sunlight"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+        </div>
+
+        <h1 id="heroHeading" class="hero-title">
+          Hey, My Beautiful Devii Jiii ❤️
+        </h1>
+
+        <p class="hero-subtitle">
+          I have something special for you...
+        </p>
+
+        <div class="hero-cta-wrap">
+          <button type="button" id="openSurpriseBtn" class="btn-surprise">
+            <span class="btn-surprise__shimmer" aria-hidden="true"></span>
+            <span class="btn-surprise__icon" aria-hidden="true">💌</span>
+            <span class="btn-surprise__text">OPEN YOUR SURPRISE</span>
+          </button>
+          <p class="hero-hint">Tap to begin our little world of love &amp; memories</p>
+        </div>
+      </div>
+
+      <a href="#envelope-section" class="scroll-cue" id="scrollCue" aria-label="Scroll to envelope">
+        <span class="scroll-cue__text">Scroll softly</span>
+        <span class="scroll-cue__arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- Main Story Journey (smoothly revealed / navigable) -->
+    <div id="surpriseJourney" class="story-journey">
+
+      <!-- =========================================================
+           2. ANIMATED INTERACTIVE ENVELOPE & 3. OUR LOVE LETTER
+           ========================================================= -->
+      <section id="envelope-section" class="section envelope-section reveal-on-scroll" aria-labelledby="envelopeHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Chapter I · A Sealed Confession</span>
+            <h2 id="envelopeHeading" class="section-title">A Letter Written Only For Aap</h2>
+            <p class="section-lead">
+              Click the wax-sealed envelope below to unseal the words my heart has been holding for you.
+            </p>
+          </div>
+
+          <div class="envelope-stage">
+            <div
+              class="envelope-wrapper"
+              id="envelopeWrapper"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-controls="loveLetterCard"
+              aria-label="Open love letter envelope"
+            >
+              <div class="envelope-shadow" aria-hidden="true"></div>
+
+              <div class="envelope-box" id="envelopeBox">
+                <!-- Back inside layer -->
+                <div class="envelope-back"></div>
+
+                <!-- Peek of letter inside envelope -->
+                <div class="envelope-letter-peek">
+                  <div class="envelope-letter-peek__lines">
+                    <span>My Dearest Devii Jiii,</span>
+                    <small>Tap to read every word from my heart...</small>
+                  </div>
+                </div>
+
+                <!-- Left, Right, Bottom Folds -->
+                <div class="envelope-fold envelope-fold--left"></div>
+                <div class="envelope-fold envelope-fold--right"></div>
+                <div class="envelope-fold envelope-fold--bottom"></div>
+
+                <!-- Top Animated Flap -->
+                <div class="envelope-flap" id="envelopeFlap"></div>
+
+                <!-- Wax Seal -->
+                <div class="wax-seal" id="waxSeal" aria-hidden="true">
+                  <div class="wax-seal__inner">
+                    <span class="wax-seal__monogram">D♥</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="envelope-prompt" id="envelopePrompt">
+                ✨ Tap the wax seal to open your letter ✨
+              </p>
+            </div>
+
+            <!-- 3. OUR LOVE LETTER (Revealed smoothly when envelope opens) -->
+            <article
+              id="loveLetterCard"
+              class="love-letter-card"
+              aria-hidden="true"
+            >
+              <div class="letter-paper">
+                <div class="letter-corner letter-corner--tl" aria-hidden="true">✿</div>
+                <div class="letter-corner letter-corner--tr" aria-hidden="true">✿</div>
+                <div class="letter-corner letter-corner--bl" aria-hidden="true">✿</div>
+                <div class="letter-corner letter-corner--br" aria-hidden="true">✿</div>
+
+                <div class="letter-header">
+                  <span class="letter-date">Written With Eternal Love</span>
+                  <h3 class="letter-salutation">My Dearest Devii Jiii,</h3>
+                </div>
+
+                <div class="letter-body">
+                  <p>
+                    There are moments in life when words feel too small for the quiet magic someone brings into your world — and with you, Devii jiii, every single day feels like one of those moments. Before you, days simply passed. Since you walked into my life, every morning carries a softer light, every ordinary evening feels warm, and even silence feels safe because you are in my thoughts.
+                  </p>
+
+                  <p class="letter-hindi" lang="hi">
+                    <span class="hindi-script">देवी जी, सच कहूँ तो आप मेरी ज़िंदगी की सबसे खूबसूरत दुआ हैं।</span>
+                    <span class="hindi-roman">Devii jiii, sach kahoon toh aap meri zindagi ki sabse khoobsurat dua hain. Aapki ek muskaan mere poore din ki thakaan mita deti hai, aur aapki awaaz sunte hi dil ko ek ajeeb sa sukoon mil jaata hai.</span>
+                  </p>
+
+                  <p>
+                    I am endlessly grateful for who you are — for the softness in your heart, the grace in the way you carry yourself, the honesty in your eyes, and the warmth you effortlessly give. Thank you for being patient with me, for understanding me even when I struggle to explain myself, and for making me want to become a gentler, stronger, better man every single day.
+                  </p>
+
+                  <p class="letter-hindi" lang="hi">
+                    <span class="hindi-script">मैं आपसे सिर्फ़ प्यार नहीं करता, मैं आपकी दिल से इज़्ज़त करता हूँ।</span>
+                    <span class="hindi-roman">Main aapse sirf pyaar nahi karta, main aapki dil se izzat karta hoon. Aapki khushi, aapke sapne, aur aapka sukoon mere liye hamesha sabse pehle rahenge. Chahe waqt kaisa bhi ho, mera haath hamesha aapke haath mein rahega — poore bharose aur poore pyaar ke saath.</span>
+                  </p>
+
+                  <p>
+                    You are not just someone I adore; you are my favorite place to rest, my proudest blessing, and the person I want beside me through every season of life. No matter how busy the world gets, my heart always knows its way back to you.
+                  </p>
+                </div>
+
+                <div class="letter-footer">
+                  <p class="letter-closing">Forever yours, in every heartbeat,</p>
+                  <p class="letter-signature">Yours Always ❤️</p>
+                </div>
+
+                <div class="letter-actions">
+                  <button type="button" id="refoldEnvelopeBtn" class="btn-soft">
+                    Seal Envelope Again
+                  </button>
+                  <a href="#memories-section" class="btn-primary-soft">
+                    See Our Memories ↓
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           4. OUR MEMORIES (Scrapbook Photo Gallery)
+           ========================================================= -->
+      <section id="memories-section" class="section memories-section reveal-on-scroll" aria-labelledby="memoriesHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Chapter II · Captured Magic</span>
+            <h2 id="memoriesHeading" class="section-title">Our Memories &amp; Your Radiance</h2>
+            <p class="section-lead">
+              Every photograph of you feels like a little poem frozen in time. Tap any frame to admire it up close or play the memory showcase.
+            </p>
+          </div>
+
+          <!-- Spotlight Featured Memory Frame -->
+          <div class="spotlight-gallery" id="spotlightGallery">
+            <div class="spotlight-card">
+              <div class="spotlight-media">
+                <div class="spotlight-frame">
+                  <img
+                    id="spotlightImg"
+                    src="assets/photos/devii1.jpeg"
+                    alt="Devii Jiii bathed in warm golden-hour sunlight"
+                    class="spotlight-img"
+                  />
+                </div>
+              </div>
+
+              <div class="spotlight-content">
+                <span class="spotlight-tag" id="spotlightTag">Memory 01 of 05 · Golden Glow</span>
+                <h3 class="spotlight-title" id="spotlightTitle">Sunlight Found Its Favorite Face</h3>
+                <p class="spotlight-caption" id="spotlightCaption">
+                  When the afternoon sun touched your smile, even golden hour looked softer just to match your warmth.
+                </p>
+                <p class="spotlight-hindi" id="spotlightHindi" lang="hi">
+                  जब धूप आपके चेहरे पर पड़ती है, तो लगता है जैसे रोशनी भी आपसे चमकना सीख रही हो।
+                </p>
+
+                <div class="spotlight-controls">
+                  <button type="button" id="spotlightPrev" class="icon-circle-btn" aria-label="Previous memory">←</button>
+                  <button type="button" id="spotlightPlayBtn" class="btn-soft btn-soft--compact" aria-pressed="false">
+                    ▶ Play Slideshow
+                  </button>
+                  <button type="button" id="spotlightNext" class="icon-circle-btn" aria-label="Next memory">→</button>
+                  <button type="button" id="openLightboxFromSpotlight" class="btn-primary-soft btn-soft--compact">
+                    View Full Photo
+                  </button>
+                </div>
+
+                <div class="spotlight-dots" id="spotlightDots" role="tablist" aria-label="Choose featured memory"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scrapbook Polaroid Masonry Grid -->
+          <div class="scrapbook-grid" id="scrapbookGrid">
+            <figure class="polaroid-card polaroid-card--tilt-left" data-index="0" tabindex="0" role="button" aria-label="Open memory 1: Golden Hour Smile">
+              <span class="washi-tape washi-tape--pink" aria-hidden="true"></span>
+              <div class="polaroid-photo">
+                <img src="assets/photos/devii1.jpeg" alt="Devii Jiii smiling softly in golden sunlight wearing pink" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="polaroid-caption">
+                <span class="polaroid-caption__title">Golden Hour Smile</span>
+                <span class="polaroid-caption__sub">Even the sun lingers a little longer around aap.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card polaroid-card--tilt-right" data-index="1" tabindex="0" role="button" aria-label="Open memory 2: Pastel Grace">
+              <span class="washi-tape washi-tape--ivory" aria-hidden="true"></span>
+              <div class="polaroid-photo">
+                <img src="assets/photos/devii2.jpeg" alt="Devii Jiii looking graceful in a pastel pink dupatta" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="polaroid-caption">
+                <span class="polaroid-caption__title">Soft Pastel Grace</span>
+                <span class="polaroid-caption__sub">Elegance stitched into every gentle glance.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card polaroid-card--tilt-slight" data-index="2" tabindex="0" role="button" aria-label="Open memory 3: Window Light Poetry">
+              <span class="washi-tape washi-tape--rose" aria-hidden="true"></span>
+              <div class="polaroid-photo">
+                <img src="assets/photos/devii3.jpeg" alt="Devii Jiii by the window in an embroidered black kurti" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="polaroid-caption">
+                <span class="polaroid-caption__title">Poetry By The Window</span>
+                <span class="polaroid-caption__sub">A quiet gaze that feels like home to my heart.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card polaroid-card--tilt-right" data-index="3" tabindex="0" role="button" aria-label="Open memory 4: Serene Afternoon">
+              <span class="washi-tape washi-tape--gold" aria-hidden="true"></span>
+              <div class="polaroid-photo">
+                <img src="assets/photos/devii4.jpeg" alt="Devii Jiii in deep indigo patterned kurti in soft sunlight" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="polaroid-caption">
+                <span class="polaroid-caption__title">Timeless Serenity</span>
+                <span class="polaroid-caption__sub">The calmest beauty I have ever known.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card polaroid-card--tilt-left polaroid-card--feature" data-index="4" tabindex="0" role="button" aria-label="Open memory 5: Crimson Saree Magic">
+              <span class="washi-tape washi-tape--pink" aria-hidden="true"></span>
+              <div class="polaroid-photo">
+                <img src="assets/photos/devii5.jpeg" alt="Devii Jiii draped in a stunning crimson red saree" loading="lazy" decoding="async" />
+              </div>
+              <figcaption class="polaroid-caption">
+                <span class="polaroid-caption__title">Crimson Saree Magic</span>
+                <span class="polaroid-caption__sub">The moment my heart forgot how to look away.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. 100 REASONS WHY I LOVE YOU
+           ========================================================= -->
+      <section id="reasons-section" class="section reasons-section reveal-on-scroll" aria-labelledby="reasonsHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Chapter III · 100 Little Truths</span>
+            <h2 id="reasonsHeading" class="section-title">100 Reasons Why I Love You</h2>
+            <p class="section-lead">
+              One honest reason at a time — in English and respectful Hindi — for every little way aap make my world brighter.
+            </p>
+          </div>
+
+          <div class="reasons-deck">
+            <div class="reasons-top-bar">
+              <div class="reasons-counter">
+                <span class="reasons-counter__num" id="reasonNumber">01</span>
+                <span class="reasons-counter__total">/ 100</span>
+              </div>
+              <span class="reasons-category" id="reasonCategory">Your Heart &amp; Kindness</span>
+              <button type="button" id="favoriteReasonBtn" class="heart-pill-btn" aria-pressed="false" aria-label="Heart this reason">
+                <span class="heart-pill-btn__icon" aria-hidden="true">♡</span>
+                <span id="favoriteCountLabel">0 Loved</span>
+              </button>
+            </div>
+
+            <div class="reasons-progress-track" aria-hidden="true">
+              <div class="reasons-progress-fill" id="reasonProgressBar"></div>
+            </div>
+
+            <div class="reason-card-stage">
+              <article class="reason-card" id="reasonCard" aria-live="polite">
+                <div class="reason-card__ornament" aria-hidden="true">❦</div>
+                <p class="reason-card__english" id="reasonEnglish"></p>
+                <div class="reason-card__divider" aria-hidden="true"></div>
+                <p class="reason-card__hindi" id="reasonHindi" lang="hi"></p>
+              </article>
+            </div>
+
+            <div class="reasons-controls">
+              <button type="button" id="prevReasonBtn" class="btn-soft">
+                ← Previous
+              </button>
+              <button type="button" id="randomReasonBtn" class="btn-soft">
+                ✨ Surprise Me
+              </button>
+              <button type="button" id="autoReasonBtn" class="btn-soft" aria-pressed="false">
+                ▶ Auto-Read
+              </button>
+              <button type="button" id="nextReasonBtn" class="btn-primary-soft">
+                Next Reason →
+              </button>
+            </div>
+
+            <div class="reasons-milestones" aria-label="Jump to milestone reason">
+              <span class="milestones-label">Jump to:</span>
+              <button type="button" class="milestone-chip" data-jump="0">#1</button>
+              <button type="button" class="milestone-chip" data-jump="24">#25</button>
+              <button type="button" class="milestone-chip" data-jump="49">#50</button>
+              <button type="button" class="milestone-chip" data-jump="74">#75</button>
+              <button type="button" class="milestone-chip" data-jump="99">#100</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           6. MY FOREVER PROMISE
+           ========================================================= -->
+      <section id="promises-section" class="section promises-section reveal-on-scroll" aria-labelledby="promisesHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Chapter IV · Written In Stone &amp; Silk</span>
+            <h2 id="promisesHeading" class="section-title">My Forever Promise To Aap</h2>
+            <p class="section-lead">
+              Love is not only how softly I speak to you today — it is how faithfully I stand beside you through every tomorrow.
+            </p>
+          </div>
+
+          <div class="promises-grid">
+            <article class="promise-card">
+              <div class="promise-card__icon" aria-hidden="true">🕊️</div>
+              <h3 class="promise-card__title">Unwavering Honesty</h3>
+              <p class="promise-card__text">
+                I promise to always be transparent with you, to speak truthfully with gentleness, and to never let unspoken doubts stand between our hearts.
+              </p>
+              <p class="promise-card__hindi" lang="hi">
+                मैं आपसे हमेशा सच कहूँगा — पूरे प्यार और साफ़ दिल के साथ।
+              </p>
+            </article>
+
+            <article class="promise-card">
+              <div class="promise-card__icon" aria-hidden="true">💍</div>
+              <h3 class="promise-card__title">Fierce Loyalty</h3>
+              <p class="promise-card__text">
+                In crowded rooms and quiet seasons alike, my heart belongs only to you. You will never have to question where you stand with me.
+              </p>
+              <p class="promise-card__hindi" lang="hi">
+                मेरा साथ और मेरी वफ़ादारी हमेशा सिर्फ़ आपके नाम रहेगी।
+              </p>
+            </article>
+
+            <article class="promise-card">
+              <div class="promise-card__icon" aria-hidden="true">🌹</div>
+              <h3 class="promise-card__title">Deepest Respect</h3>
+              <p class="promise-card__text">
+                I promise to honor your voice, your boundaries, your family, and your feelings — treating you with the grace and dignity you always deserve.
+              </p>
+              <p class="promise-card__hindi" lang="hi">
+                आपके हर जज़्बात और आपकी हर बात का सम्मान मेरे लिए सबसे ऊपर है।
+              </p>
+            </article>
+
+            <article class="promise-card">
+              <div class="promise-card__icon" aria-hidden="true">⏳</div>
+              <h3 class="promise-card__title">Endless Patience</h3>
+              <p class="promise-card__text">
+                On hard days when the world feels heavy, I won’t rush you or walk away. I will sit beside you, listen softly, and hold your peace steady.
+              </p>
+              <p class="promise-card__hindi" lang="hi">
+                मुश्किल वक़्त में भी मैं पूरे धैर्य के साथ आपका हाथ थामे रहूँगा।
+              </p>
+            </article>
+
+            <article class="promise-card promise-card--wide">
+              <div class="promise-card__icon" aria-hidden="true">✨</div>
+              <h3 class="promise-card__title">Championing Your Dreams</h3>
+              <p class="promise-card__text">
+                Every dream you carry in your heart matters to me. I promise to be your loudest supporter, your safe harbor when you’re tired, and the person cheering brightest as you rise and shine.
+              </p>
+              <p class="promise-card__hindi" lang="hi">
+                आपके हर सपने को अपना समझकर मैं हमेशा आपकी ताक़त बनूँगा।
+              </p>
+            </article>
+          </div>
+
+          <div class="promise-statement-box">
+            <div class="promise-statement-seal" aria-hidden="true">♥</div>
+            <blockquote class="promise-statement-quote">
+              “I don't just want beautiful moments with you. I want a beautiful lifetime with you.”
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           7. FINAL SURPRISE
+           ========================================================= -->
+      <section id="final-section" class="section final-section reveal-on-scroll" aria-labelledby="finalHeading">
+        <div class="final-backdrop-flowers" aria-hidden="true">
+          <!-- Animated SVG Botanical Roses -->
+          <svg class="bloom-flower bloom-flower--left" viewBox="0 0 160 160" fill="none">
+            <g class="flower-rotate">
+              <ellipse cx="80" cy="40" rx="22" ry="34" fill="#f9bfd1" opacity="0.75" />
+              <ellipse cx="80" cy="120" rx="22" ry="34" fill="#f9bfd1" opacity="0.75" />
+              <ellipse cx="40" cy="80" rx="34" ry="22" fill="#f49ebb" opacity="0.75" />
+              <ellipse cx="120" cy="80" rx="34" ry="22" fill="#f49ebb" opacity="0.75" />
+              <ellipse cx="52" cy="52" rx="22" ry="32" transform="rotate(-45 52 52)" fill="#fad5e1" opacity="0.85" />
+              <ellipse cx="108" cy="108" rx="22" ry="32" transform="rotate(-45 108 108)" fill="#fad5e1" opacity="0.85" />
+              <ellipse cx="108" cy="52" rx="22" ry="32" transform="rotate(45 108 52)" fill="#f7b3c9" opacity="0.85" />
+              <ellipse cx="52" cy="108" rx="22" ry="32" transform="rotate(45 52 108)" fill="#f7b3c9" opacity="0.85" />
+              <circle cx="80" cy="80" r="18" fill="#d95f87" />
+              <circle cx="80" cy="80" r="9" fill="#ffe8ef" />
+            </g>
+          </svg>
+
+          <svg class="bloom-flower bloom-flower--right" viewBox="0 0 160 160" fill="none">
+            <g class="flower-rotate-reverse">
+              <ellipse cx="80" cy="40" rx="22" ry="34" fill="#f9bfd1" opacity="0.75" />
+              <ellipse cx="80" cy="120" rx="22" ry="34" fill="#f9bfd1" opacity="0.75" />
+              <ellipse cx="40" cy="80" rx="34" ry="22" fill="#f49ebb" opacity="0.75" />
+              <ellipse cx="120" cy="80" rx="34" ry="22" fill="#f49ebb" opacity="0.75" />
+              <ellipse cx="52" cy="52" rx="22" ry="32" transform="rotate(-45 52 52)" fill="#fad5e1" opacity="0.85" />
+              <ellipse cx="108" cy="108" rx="22" ry="32" transform="rotate(-45 108 108)" fill="#fad5e1" opacity="0.85" />
+              <ellipse cx="108" cy="52" rx="22" ry="32" transform="rotate(45 108 52)" fill="#f7b3c9" opacity="0.85" />
+              <ellipse cx="52" cy="108" rx="22" ry="32" transform="rotate(45 52 108)" fill="#f7b3c9" opacity="0.85" />
+              <circle cx="80" cy="80" r="18" fill="#d95f87" />
+              <circle cx="80" cy="80" r="9" fill="#ffe8ef" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="container final-container">
+          <div class="final-card">
+            <div class="final-hearts-row" aria-hidden="true">
+              <span class="float-heart fh-1">🌸</span>
+              <span class="float-heart fh-2">💖</span>
+              <span class="float-heart fh-3">🌹</span>
+              <span class="float-heart fh-4">💗</span>
+              <span class="float-heart fh-5">🌸</span>
+            </div>
+
+            <!-- Keepsake Mini Portrait Garland of All 5 Real Photos -->
+            <div class="final-keepsake-garland" aria-label="Devii Jiii portrait keepsake row">
+              <div class="garland-thumb"><img src="assets/photos/devii1.jpeg" alt="Devii Jiii portrait 1" loading="lazy" /></div>
+              <div class="garland-thumb"><img src="assets/photos/devii2.jpeg" alt="Devii Jiii portrait 2" loading="lazy" /></div>
+              <div class="garland-thumb garland-thumb--center"><img src="assets/photos/devii5.jpeg" alt="Devii Jiii in red saree" loading="lazy" /></div>
+              <div class="garland-thumb"><img src="assets/photos/devii3.jpeg" alt="Devii Jiii portrait 3" loading="lazy" /></div>
+              <div class="garland-thumb"><img src="assets/photos/devii4.jpeg" alt="Devii Jiii portrait 4" loading="lazy" /></div>
+            </div>
+
+            <span class="section-kicker">Chapter V · Always &amp; Always</span>
+            <h2 id="finalHeading" class="final-message">
+              Devii jiii, if I could choose again, I would still choose you. In every lifetime, in every universe. ❤️
+            </h2>
+
+            <p class="final-hindi" lang="hi">
+              हर जन्म, हर सफ़र, और हर दुनिया में — मेरा दिल सिर्फ़ आपको ही चुनेगा, देवी जी।
+            </p>
+
+            <div class="final-actions">
+              <button type="button" id="celebrateLoveBtn" class="btn-surprise btn-surprise--compact">
+                <span class="btn-surprise__shimmer" aria-hidden="true"></span>
+                <span aria-hidden="true">🌹</span>
+                <span>Shower Roses &amp; Hearts</span>
+              </button>
+              <button type="button" id="replayJourneyBtn" class="btn-soft">
+                ↺ Replay Surprise
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made solely with love, respect, and gratitude for <strong>Devii Jiii</strong> ❤️</p>
+  </footer>
+
+  <!-- Full-Screen Luxury Lightbox Modal for Memories -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close photo viewer">✕</button>
+
+      <div class="lightbox-media-wrap">
+        <button type="button" id="lightboxPrev" class="lightbox-nav lightbox-nav--prev" aria-label="Previous photo">‹</button>
+        <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+        <button type="button" id="lightboxNext" class="lightbox-nav lightbox-nav--next" aria-label="Next photo">›</button>
+      </div>
+
+      <div class="lightbox-info">
+        <span class="lightbox-counter" id="lightboxCounter">1 / 5</span>
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <p class="lightbox-hindi" id="lightboxHindi" lang="hi"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Deferred / ES Modules or clean ordered classic scripts for file:// & GitHub Pages compatibility) -->
+  <script src="js/reasons.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
